@@ -1,0 +1,36 @@
+Phase,Duration,Monthly_Hours,Total_Hours,Key_Topics,Milestones,Status
+Phase 1: Programming Fundamentals,3-6 months,240-600,240-600,"Data Structures & Algorithms, Core Programming Languages, System Design Basics","Master DSA, 1 programming language proficiency, 20+ LeetCode problems solved",Not Started
+Phase 2: Software Engineering Practices,2-3 months,120-300,120-300,"Version Control (Git/GitHub), Testing & Quality (Unit/Integration), Code Best Practices, DevOps Basics (CI/CD, Docker)","Git mastery, 10+ unit tests written, 1 project with CI/CD pipeline",Not Started
+Phase 3: Modern Development Stack,2-3 months,120-300,120-300,"Full-Stack Web (JavaScript + React + Node.js) OR Backend (Python + FastAPI) OR Mobile OR Data/ML, API Design (REST/GraphQL), Database Design","1 complete full-stack project, API design skills, Database optimization",Not Started
+Phase 4: AI & ML Fundamentals,2-3 months,120-300,120-300,"Machine Learning Basics (Supervised/Unsupervised), Deep Learning & LLMs, AI Tools & APIs (OpenAI/Claude/Gemini), Prompt Engineering","ML model built, Understanding of LLMs, 5+ AI API projects",Not Started
+Phase 5: AI Integration in Software Engineering,2-3 months,120-300,120-300,"GitHub Copilot & Code Assistants, AI-Powered Development Tools (Testing, Documentation, Code Review), Building AI Features (Chatbots, Summarizers, RAG)","1 AI-integrated application, Advanced prompt engineering skills",Not Started
+Phase 6: Advanced Topics,2-3 months,90-300,90-300,"Advanced Prompt Engineering, Fine-tuning LLMs, Vector Databases & Semantic Search, Production ML Systems, Scaling AI Applications","Production-ready ML system, Vector DB implementation",Not Started
+Phase 7: Real-World Projects & Portfolio,3-6 months,300-600,300-600,"Build 5 substantial projects: Traditional Software, AI-Integrated, Full ML Pipeline, Startup/SaaS, Open-Source Contributions, Technical Blog","Strong GitHub portfolio, 5+ projects, Technical articles published",Not Started
+
+Weekly Tracking,,,,,
+Day,DSA Problem,Learning Topic,Project/Commit,Hours,Status
+Monday,1 LeetCode Easy,Current Phase Topic,GitHub Commit,3-4,Pending
+Tuesday,1 LeetCode Easy,Current Phase Topic,GitHub Commit,3-4,Pending
+Wednesday,1 LeetCode Medium,Current Phase Topic,GitHub Commit,3-4,Pending
+Thursday,-,Current Phase Topic,GitHub Commit,3-4,Pending
+Friday,1 LeetCode Medium,Week Review,Weekly Project,4-5,Pending
+Saturday,2-3 LeetCode Medium,Practice Previous Week,Portfolio Update,3-4,Pending
+Sunday,-,Plan Next Week,Documentation,2-3,Pending
+
+Daily Routine,,,,,
+Time Slot,Duration,Activity,Deliverable,Goal
+Morning,30-45 mins,1 LeetCode Problem,Solved Problem + GitHub Commit,Build problem-solving skills
+Afternoon,1.5-2 hours,Learning Block (Tutorial + Code Along),Learning Notes + Code Commit,Concept mastery
+Evening,1-1.5 hours,Project Work,Project Milestone + GitHub Commit,Real-world application
+
+Accountability Metrics,,,,,
+Frequency,Metric,Target,Proof,Status
+Daily,GitHub Commits,1 commit/day,Green squares on GitHub,
+Weekly,Blog/Learning Notes,1 article,Published notes,
+Weekly,LeetCode Problems,5-7 problems,LeetCode profile public,
+Monthly,Complete Project,1 project,GitHub repo with complete code,
+Quarterly,Portfolio Review,3-month milestone,LinkedIn + GitHub showcase,
+
+Total Timeline,17-32 months,1100-2700 hours total,,,
+Intensive (Full-Time),8-12 months,40+ hrs/week,,,
+Part-Time (20-25 hrs/week),24-32 months,20-25 hrs/week,,,
